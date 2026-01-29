@@ -1,0 +1,85 @@
+:root {
+  --dark-color: #021923;
+  --pink-color: #e928a0;
+  --blue-color: #31a6d9;
+}
+
+[data-bs-theme="dark-mode"] {
+    --bs-body-color: var(--bs-white);
+    --bs-body-color-rgb: #{to-rgb($white)};
+    --bs-body-bg: var(--dark-color);
+    --bs-body-bg-rgb: #{to-rgb(var(--dark-color))};
+    --bs-tertiary-bg: #{var(--dark-color)-600};
+  
+    .dropdown-menu {
+      --bs-dropdown-bg: #{mix($blue-500, $blue-600)};
+      --bs-dropdown-link-active-bg: #{$blue-700};
+    }
+  
+    .btn-secondary {
+      --bs-btn-bg: var(--pink-color);
+      --bs-btn-border-color: var(--pink-color);
+      --bs-btn-hover-bg: #{darken(mix($gray-600, $blue-400, .5), 5%)};
+      --bs-btn-hover-border-color: #{rgba($white, .25)};
+      --bs-btn-active-bg: #{darken(mix($gray-600, $blue-400, .5), 10%)};
+      --bs-btn-active-border-color: #{rgba($white, .5)};
+      --bs-btn-focus-border-color: #{rgba($white, .5)};
+      --bs-btn-focus-box-shadow: 0 0 0 .25rem rgba(255, 255, 255, .2);
+    }
+    
+  }
+
+.color-p {
+    color: #e928a0 !important;
+}
+
+.color-p strong {
+    color: #31a6d9;
+}
+
+.color-b {
+    color: #31a6d9 !important;
+}
+
+.color-b strong{
+    color: #e928a0;
+}
+
+.color-10 {
+    color: #e928a0;
+}
+
+.color-10::first-letter {
+    color: #31a6d9;
+}
+
+.color-10 strong {
+    color: #31a6d9;
+}
+
+.bg-b {
+  background-color: #31a6d9;
+  width: fit-content;
+}
+
+.bg-p {
+  background-color: #e928a0;
+  width: fit-content;
+}
+
+.header-0 {
+	height: 0 !important;
+}
+
+main.no-result {
+  display: flex;
+  justify-content: center; 
+  align-items: center; 
+  min-height: 85vh; 
+  
+}
+
+main.result {
+  padding-bottom: 7vw !important;
+  margin-bottom: 0;
+}
